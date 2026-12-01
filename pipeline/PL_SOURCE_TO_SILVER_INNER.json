@@ -385,6 +385,9 @@
 				"type": "String"
 			}
 		},
+		"folder": {
+			"name": "trash"
+		},
 		"annotations": []
 	}
 }
